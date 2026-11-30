@@ -1,7 +1,7 @@
 {
   "name": "design",
   "version": "0.1.0",
-  "description": "Collection of 10 skill(s)",
+  "description": "Design and UI skills for frontend taste, critique, polish, and design-system extraction.",
   "skills": [
     {
       "source": "anthropics/skills",
