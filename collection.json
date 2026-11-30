@@ -1,0 +1,47 @@
+{
+  "name": "design",
+  "version": "0.1.0",
+  "description": "Collection of 10 skill(s)",
+  "skills": [
+    {
+      "source": "anthropics/skills",
+      "skill": "canvas-design"
+    },
+    {
+      "source": "leonxlnx/taste-skill",
+      "skill": "design-taste-frontend"
+    },
+    {
+      "source": "emilkowalski/skill",
+      "skill": "emil-design-eng"
+    },
+    {
+      "source": "arvindrk/extract-design-system",
+      "skill": "extract-design-system"
+    },
+    {
+      "source": ".",
+      "skill": "frontend-design"
+    },
+    {
+      "source": "pbakaus/impeccable",
+      "skill": "impeccable"
+    },
+    {
+      "source": ".",
+      "skill": "sleek-design-mobile-apps"
+    },
+    {
+      "source": ".",
+      "skill": "ui-ux-pro-max"
+    },
+    {
+      "source": ".",
+      "skill": "vercel-composition-patterns"
+    },
+    {
+      "source": ".",
+      "skill": "web-design-guidelines"
+    }
+  ]
+}
