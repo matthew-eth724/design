@@ -1,6 +1,6 @@
 {
   "name": "design",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design and UI skills for frontend taste, critique, polish, and design-system extraction.",
   "skills": [
     {
@@ -42,6 +42,10 @@
     {
       "source": ".",
       "skill": "web-design-guidelines"
+    },
+    {
+      "source": ".",
+      "skill": "opencore-standard"
     }
   ]
 }
